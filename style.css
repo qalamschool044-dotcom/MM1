@@ -1,0 +1,43 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.mm1 {
+    width: 100%;
+    height: 40px;
+    background: linear-gradient(to right, #48231f, #19050A);
+    border: 1px solid #777;
+}
+
+.mm2 {
+    width: 90%;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.mm3 {
+    
+    height: 100%;
+    color: #F2F2F2;
+    text-align: center;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+
+.mm4 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: white;
+    font-size: 11px;
+    font-family: Arial;
+    margin-right: 50px;
+}
