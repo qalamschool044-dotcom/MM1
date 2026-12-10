@@ -151,3 +151,61 @@
     height: 100%;
     object-fit: contain;
 }
+
+
+
+
+
+
+
+.mm11 {
+    width: 100%;
+    height: 700px;
+    background: linear-gradient(to right, #280507, #100b10);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid #383838;
+    border: none;
+}
+
+.mm12 {
+    width: 75%;
+    height: 600px;
+    background-image: linear-gradient(rgba(30, 5, 5, 0.5), rgba(30, 5, 5, 0.5)), url("./Астронавт\ среди\ красных\ каньонов.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.mm13 {
+    width: 70%;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    height: 400px;
+}
+
+.mm13 h1 {
+    font-size: 61px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 12px;
+}
+
+.mm13 h2 {
+    font-size: 20px;
+    font-weight: normal;
+    font-family: Arial, sans-serif;
+    margin-bottom: 10px;
+    color: #F2F2F2;
+}
+
+.mm13 p {
+    font-size: 20px;
+    text-align: justify;
+    font-family: Arial, sans-serif;
+    color: #F2F2F2;
+}
+
