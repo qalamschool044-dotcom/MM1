@@ -277,3 +277,74 @@
     font-size: 11px;
     cursor: pointer;
 }
+
+
+
+
+
+
+
+
+
+.mm18 {
+    width: 100%;
+    height: 450px;
+    background: linear-gradient(to right, #280507, #100b10);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid #383838;
+    border: none;
+    
+}
+
+.mm19 {
+    width: 69%;
+    height: 290px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+
+.mm20 {
+    width: 52%;
+    color: white;
+}
+
+.mm20 h2 {
+    font-size: 17px;
+    font-weight: normal;
+    font-family: Arial, sans-serif;
+    margin-bottom: 12px;
+}
+
+.mm20 p {
+    font-size: 11px;
+    color: #c9c1c1;
+    font-family: Arial, sans-serif;
+    margin-bottom: 20px;
+}
+
+.mm20 button {
+    width: 100px;
+    height: 25px;
+    background: #00505a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.mm21 {
+    width: 28%;
+    height: 100%;
+}
+
+.mm21 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
